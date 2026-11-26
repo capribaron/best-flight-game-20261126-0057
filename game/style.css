@@ -1,0 +1,32 @@
+/* Aurora Skies — Island Hopper: page chrome around the game canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #06121c; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+#stage { text-align: center; }
+#game {
+  display: block;
+  width: 1280px;
+  height: 800px;
+  max-width: 96vw;
+  max-height: 82vh;
+  border-radius: 10px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+  background: #0b4a63;
+  cursor: crosshair;
+}
+#help {
+  margin-top: 10px;
+  color: #9fc6d8;
+  font-size: 13px;
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+#help b { color: #ffd23f; font-weight: 700; }
